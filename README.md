@@ -17,6 +17,7 @@ CS student, mostly just curious about everything.
  &nbsp;I'm looking to collaborate on **AI projects, data tools, and things that started as someone's personal frustration**
 
 ###  Tech Stack
+> **Disclaimer:** This is a collection of technologies I’ve worked with or experimented with. I’m still learning and improving across all of them, and definitely don’t claim to master them all.
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
